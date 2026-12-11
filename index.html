@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meal Search Website</title>
+
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+    <header>
+        <h2>Meal Explorer</h2>
+        <p>Find Your Favourite Meals</p>
+    </header>
+
+    <section class="search">
+        <h1>Search Your Meal</h1>
+        <input type="text" id="mealBox" placeholder="Enter meal name">
+        <input type="number" id="mealNumber" placeholder="How many meals?" min="1">
+        <button onclick="connect()">Search</button>
+
+    </section>
+
+    <section class="results">
+        <h2>Meal Results</h2>
+        <div id="showArea" class="mealContainer"></div>
+        <button id="showAllBtn" onclick="showAll()">SHOW ALL</button>
+
+    </section>
+
+
+    <footer>
+        <p>Food Explorer | Find and enjoy your favourite meals.</p>
+    </footer>
+
+    <script src="mealsearch.js"></script>
+
+</body>
+</html>
