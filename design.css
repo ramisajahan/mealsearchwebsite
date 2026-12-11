@@ -1,124 +1,151 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #F7F9FC;
-    color: #34445A;
+    background-color: #F8F7F4;
+    color: #3D4652;
     margin: 0;
 }
 
+/* Header */
 header {
-    background-color: #B8D5E8;
-    color: #263B50;
+    background-color: #DCEAE7;
+    color: #344B50;
     text-align: center;
     padding: 25px;
 }
 
-header h2 {
+header h1 {
     margin: 0;
 }
 
 header p {
+    color: #657B7B;
     margin-top: 10px;
-    color: #52677D;
 }
 
-
+/* Search Section */
 .search {
     text-align: center;
-    padding: 45px;
-    background-color: #EEF5F9;
+    padding: 45px 20px;
+    background-color: #F0F5F4;
 }
 
 .search h1 {
-    color: #344D66;
-    margin-bottom: 20px;
+    color: #405C60;
+    margin-bottom: 25px;
 }
 
-.search p {
-    color: #718096;
-}
-
+/* Input */
 input {
     padding: 12px;
     margin: 5px;
-    border: 1px solid #C9D7E2;
-    border-radius: 7px;
+    border: 1px solid #C9D9D5;
+    border-radius: 6px;
+    outline: none;
     background-color: white;
-    color: #34445A;
+    color: #3D4652;
 }
 
-input:focus {
-    outline: 2px solid #A7C8DF;
-}
-
+/* Buttons */
 button {
-    padding: 12px 20px;
-    background-color: #759DBB;
+    padding: 12px 22px;
+    background-color: #789B96;
     color: white;
     border: none;
-    border-radius: 7px;
+    border-radius: 6px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #547D9D;
+    background-color: #557D78;
 }
 
-
-
+/* Results Section */
 .results {
-    padding: 30px;
+    padding: 35px 20px;
     text-align: center;
 }
 
 .results h2 {
-    color: #344D66;
+    color: #405C60;
     margin-bottom: 25px;
 }
 
-
+/* Meal Grid */
 .mealContainer {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+    justify-content: center;
+    gap: 25px;
 }
 
-
-
+/* Meal Card */
 .innerStyle {
     background-color: white;
     padding: 18px;
     border-radius: 12px;
-    box-shadow: 0px 3px 12px #DCE5EC;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
     text-align: left;
+    overflow: hidden;
 }
 
+/* Meal Image */
 .innerStyle img {
     width: 100%;
-    border-radius: 10px;
-    margin: 10px 0;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 9px;
+    display: block;
+    margin: 12px auto;
 }
 
+/* Meal Title */
 .innerStyle h3 {
-    color: #547D9D;
-    margin: 10px 0;
+    color: #668D86;
+    margin-bottom: 12px;
 }
 
+/* Meal Details */
 .innerStyle p {
-    color: #526174;
-    margin: 10px 0;
+    color: #626D73;
+    font-size: 14px;
     line-height: 1.6;
+    margin: 10px 0;
 }
 
+/* Show All Button */
 #showAllBtn {
     display: none;
     margin: 25px auto;
 }
 
+/* Footer */
 footer {
-    background-color: #B8D5E8;
-    color: #344D66;
+    background-color: #DCEAE7;
+    color: #405C60;
     text-align: center;
     padding: 25px;
     margin-top: 30px;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+
+    .mealContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .innerStyle {
+        width: 100%;
+    }
+
+    input {
+        width: 90%;
+    }
 }
